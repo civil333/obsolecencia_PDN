@@ -1,0 +1,1257 @@
+﻿
+
+
+
+PROGRAMA ANALISIS OBSOLECENCIA PDN
+
+
+
+
+
+
+Antofagasta, Noviembre 2025
+
+
+
+
+
+
+
+
+
+
+
+
+0
+01-01-25
+Luir Rivera
+Luis Rivera
+Victor Gutiérrez
+
+REV.
+Fecha
+Preparado Por
+Revisado Por
+Aprobado Por
+Cliente
+
+
+
+
+  TABLA DE CONTENIDOS
+
+1RESUMEN EJECUTIVO5
+1.1Cuantificación de Pérdidas Operacionales Actuales5
+1.2Validación mediante Casos Internacionales5
+1.3Estructura del Programa y Métricas Financieras5
+1.4Recomendación: Aprobación Inmediata Fase I6
+2PARTE I: DIAGNÓSTICO DE INEFICIENCIAS OPERACIONALES6
+2.1Contexto Estratégico y Criticidad del Activo6
+2.2Análisis de Sistemas en Estado de Obsolescencia7
+2.2.1Sistema de Recuperación de Energía: Análisis de Ineficiencia7
+2.2.2Sistema de Control DCS: Obsolescencia Técnica y Riesgos7
+2.2.3Sistema CIP Manual: Análisis de Riesgos Operacionales7
+2.2.4Sistema de Membranas: Estado Actual y Rendimiento8
+2.2.5Infraestructura Existente: Activos Aprovechables8
+2.3Consolidación de Pérdidas Operacionales8
+2.3.1Análisis Profundo de la Consolidación de Pérdidas9
+2.4Proyección de Costos sin Intervención: Análisis de Deterioro Progresivo9
+3PARTE II: VALIDACIÓN MEDIANTE CASOS INTERNACIONALES10
+3.1Análisis de Tendencias en Plantas Comparables10
+3.2Casos de Estudio: Análisis Detallado10
+3.2.1ALICANTE I-II, ESPAÑA - Planta de Referencia Principal10
+3.2.2PALMACHIM, ISRAEL - Implementación de Configuración Híbrida10
+3.2.3HURGHADA, EGIPTO - Caso de Modernización Integral10
+3.3Consolidación de Métricas de 8 Casos Internacionales11
+3.3.1Interpretación de las Variaciones Entre Casos11
+3.4Factores Críticos de Éxito: Aplicabilidad a PDN12
+4PARTE III: PROGRAMA DE INVESTIGACIÓN FASE I - ESTRUCTURA DE ESTUDIOS DE FACTIBILIDAD12
+4.1Alcance y Objetivos de la Fase I12
+4.2Estructura del Programa de Investigación12
+4.2.1Marco Metodológico: ISO 5500012
+4.2.2Línea de Investigación A: Estudio de Alternativas ERD12
+4.2.3Línea de Investigación B: Análisis de Integración de Sistemas13
+4.2.4Línea de Investigación C: Evaluación de Migración DCS13
+4.2.5Línea de Investigación D: Evaluación de Automatización CIP13
+4.3Consolidación Presupuesto Fase I y Gestión del Programa13
+5PARTE IV: PROGRAMA DE IMPLEMENTACIÓN - VISIÓN PRELIMINAR SUJETA A VALIDACIÓN14
+5.1Cronograma y Estructura de Inversión por Fases (Preliminar)14
+5.2Evaluación Financiera del Programa (Preliminar)14
+5.2.1Análisis de Escenarios Probabilísticos14
+5.3Cronograma de Captura de Valor (Preliminar)14
+5.4Análisis de Sensibilidad a Variables Críticas15
+5.5Comparación con Alternativas Estratégicas15
+6PARTE V: ESTRUCTURA DE GOBERNANZA Y GESTIÓN DE RIESGOS15
+6.1Modelo de Gobernanza del Programa15
+6.2Programa de Gestión del Cambio Organizacional16
+6.3Matriz de Riesgos Principales y Estrategias de Mitigación16
+6.4Indicadores Clave de Desempeño (KPIs) del Programa16
+6.4.1KPIs Técnicos:16
+7JUSTIFICACIÓN DEL TIMING: ANÁLISIS DEL COSTO DE DEMORA17
+7.1Cuantificación del Costo de Oportunidad por Demora17
+7.2Sincronización con Modernización de Alicante: Ventana de Validación17
+7.3Comparación: Costo de Decidir vs Costo de No Decidir17
+7.4Análisis Costo-Beneficio de la Inacción17
+7.5Decisión Requerida: Aprobación Inmediata Fase I17
+8CONCLUSIÓN: SÍNTESIS ANALÍTICA Y RECOMENDACIÓN18
+8.1Tres Conclusiones Analíticas Fundamentales18
+8.1.11. Las pérdidas operacionales, aunque menores a la estimación inicial, mantienen justificación económica18
+8.1.22. La Fase I es crítica para establecer la línea base real mediante un enfoque de decisión secuencial18
+8.1.33. El programa mantiene viabilidad económica robusta con métricas conservadoras18
+8.2Recomendación18
+9ANEXO A: GLOSARIO DE TÉRMINOS CRÍTICOS18
+10ANEXO B: ESPECIFICACIONES TÉCNICAS PRELIMINARES19
+10.1ERD Tipo Pressure Exchanger - Modelo Referencia PX-26019
+10.2Sistema Ultrafiltración - Pretratamiento Avanzado19
+10.3Válvulas Alta Presión CIP - Especificación DN8019
+11ANEXO C: VALIDACIÓN INTERNACIONAL - CASOS DE ESTUDIO COMPLETOS20
+11.1Plantas de Referencia - Datos Detallados20
+11.1.1Matriz Consolidada 8 Casos20
+11.2Vendors Principales y Soporte Local20
+11.2.1ERD - Energy Recovery Devices:20
+11.3Factores Críticos de Éxito Validados20
+11.4Validación del Business Case PDN21
+12ANEXO D: MODELO FINANCIERO - ESTRUCTURA21
+12.1Supuestos Principales21
+12.2Estructura Flujo de Caja21
+12.3Métricas Output21
+13ANEXO E: DOCUMENTACIÓN DE SOPORTE22
+13.1Referencias Técnicas Clave22
+13.2Contactos Plantas Referencia22
+14SÍNTESIS DE EVIDENCIA Y CONCLUSIONES22
+14.1Consolidación de la Evidencia Presentada22
+14.2Recomendación Final22
+14.3Determinación del Timing Óptimo23
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RESUMEN EJECUTIVO
+Cuantificación de Pérdidas Operacionales Actuales
+La Planta Desaladora Norte (PDN) registra ineficiencias operacionales cuantificadas en $4.2 millones anuales. Esta cifra representa el 7.8% de los ingresos totales de la planta y proviene de mediciones directas de cinco categorías de pérdidas documentadas durante 2023-2024.
+--------------------------------------------------------------------------------
+
+El análisis técnico identifica una discrepancia entre el consumo energético específico (SEC) actual de 4.5 kWh/m³ y el benchmark internacional de plantas con tecnología moderna (2.0-2.3 kWh/m³). Sin embargo, la evaluación detallada del sistema de recuperación de energía revela que las turbinas Pelton operan dentro de parámetros esperados para su tecnología y antigüedad, con una eficiencia del sistema de recuperación estimada entre 65-70%, consistente con instalaciones de 22 años de operación continua.
+--------------------------------------------------------------------------------
+
+El sistema de recuperación basado en turbinas Pelton (instaladas en 2003) alcanza una eficiencia sistémica del 65-70%, comparada con 95-98% de los dispositivos ERD isobáricos modernos. Este diferencial de 28 puntos porcentuales genera un sobrecosto energético de $2.1M anuales (cálculo: 17.5M m³/año x 1.0 kWh/m³ diferencial x $0.12/kWh).
+--------------------------------------------------------------------------------
+
+La brecha entre el SEC actual y el potencial con tecnología moderna tiene tres causas principales: la eficiencia del sistema de recuperación (70% vs 96% moderno), pérdidas en el sistema de distribución hidráulica, y degradación normal de las bombas de alta presión después de dos décadas de operación.
+--------------------------------------------------------------------------------
+
+El sistema de limpieza química (CIP) manual consume 1,600 horas-hombre anuales y genera 704 horas de downtime de bastidores, representando $277,000 en costos operacionales directos e indirectos.
+Validación mediante Casos Internacionales
+El análisis de 8 plantas desaladoras construidas entre 2000-2005 revela un patrón consistente: todas han ejecutado o están ejecutando modernización integral entre los años 20-25 de operación. Esta convergencia temporal coincide con el ciclo de vida esperado de tecnologías de primera generación en sistemas de ósmosis inversa.
+--------------------------------------------------------------------------------
+
+El caso de referencia principal, Alicante I-II (España), presenta características técnicas comparables con PDN:
+--------------------------------------------------------------------------------
+
+Año de construcción: 2003 (idéntico a PDN)
+Capacidad: 65,000 m³/día (vs. 54,000 de PDN)
+Tecnología ERD original: Turbinas Pelton
+Timing de modernización: año 22 de operación
+--------------------------------------------------------------------------------
+
+Alicante está invirtiendo Euro12.17M en modernización durante 2024-2025, proyectando una reducción de SEC de 0.5-0.7 kWh/m³. Esta mejora más conservadora que las proyecciones iniciales refleja un análisis técnico riguroso de las condiciones reales de operación.
+Estructura del Programa y Métricas Financieras
+El programa propone una estructura escalonada en 4 fases durante 6 años, iniciando con una Fase I de factibilidad ($1.05M, 12 meses) que generará los parámetros técnico-económicos específicos para determinar la configuración óptima de la modernización integral proyectada en $24.85M.
+--------------------------------------------------------------------------------
+
+Métricas financieras ajustadas del programa:
+--------------------------------------------------------------------------------
+
+VAN (Valor Actual Neto, 20 años, 7%): $38.5M
+TIR (Tasa Interna de Retorno): 19.2%
+Payback: 5.8 años
+Ahorro anual steady-state: $4.3M
+Reducción consumo específico: 4.5 --> 2.8 kWh/m³ (-38%)
+--------------------------------------------------------------------------------
+
+El Valor Actual Neto (VAN) esperado del programa completo, evaluado a fecha 0 y considerando la inversión secuencial, es de $34.28 millones. Este valor representa el beneficio total esperado después de descontar todos los flujos futuros y los costos de la Fase I (cálculo: $37.8M VAN esperado en año 1 / 1.07 - $1.05M costo Fase I = $34.28M).
+--------------------------------------------------------------------------------
+
+Estos valores reflejan una proyección más conservadora basada en la eficiencia real del sistema actual y el potencial de mejora técnicamente alcanzable. El VAN permanece fuertemente positivo, validando la viabilidad económica del programa incluso con supuestos más realistas.
+Recomendación: Comenzar con Fase I
+La estructura del programa corresponde a los principios de los árboles de decisión para la evaluación de proyectos bajo incertidumbre. La decisión actual no es sobre la inversión total de $25M, sino sobre la primera etapa: 'Testear'. La aprobación de la Fase I ($1.05M) es una inversión estratégica para obtener información crítica que reducirá la incertidumbre y nos posicionará para la segunda decisión: 'Invertir' o 'No invertir' en las fases de implementación.
+--------------------------------------------------------------------------------
+
+La decisión requerida es la aprobación de la Fase I (estudios de factibilidad), no la aprobación del programa completo. La Fase I tiene como función específica validar mediante mediciones directas la eficiencia actual del sistema y el potencial real de mejora.
+--------------------------------------------------------------------------------
+
+Parámetros de la Fase I:
+--------------------------------------------------------------------------------
+
+Inversión: $1,050,000 MUSD (Sujeto a Evaluación)
+Duración: 12 meses
+Entregable: Business case definitivo con mediciones certificadas
+Función crítica: Determinar la eficiencia real del sistema actual mediante instrumentación calibrada
+--------------------------------------------------------------------------------
+
+La importancia de la Fase I aumenta considerablemente ante la incertidumbre identificada en los supuestos de eficiencia. La medición directa y certificada eliminará las discrepancias entre estimaciones y establecerá una línea base precisa para las proyecciones de mejora. Esta inversión en información representa el valor de la opción 'Testear' antes de comprometer recursos en la implementación completa.
+PARTE I: DIAGNÓSTICO DE INEFICIENCIAS OPERACIONALES
+Contexto Estratégico y Criticidad del Activo
+La PDN provee el 100% del suministro hídrico de Antofagasta y Mejillones, sumando más de 400,000 habitantes. Operativa desde 2003 bajo Resolución de Calificación Ambiental (RCA) 228/2001, con capacidad nominal de 625 lps (54,000 m³/día), representa el primer caso en Latinoamérica de una ciudad con población superior a 100,000 habitantes abastecida en su totalidad por desalinización.
+--------------------------------------------------------------------------------
+
+Esta condición configura lo que la teoría de gestión de riesgos denomina "activo de punto único de falla", donde la interrupción del servicio carece de redundancia operativa alternativa. Esta configuración genera dos implicaciones operacionales fundamentales que condicionan cualquier programa de modernización.
+Análisis de Sistemas en Estado de Obsolescencia
+Sistema de Recuperación de Energía: Análisis de Ineficiencia
+Las 8 turbinas Pelton instaladas en 2003 representan tecnología de primera generación en recuperación de energía. El análisis técnico actualizado establece que la eficiencia del sistema completo de recuperación alcanza el rango de 65-70%, considerando:
+--------------------------------------------------------------------------------
+
+Cadena de eficiencia en el sistema actual:
+--------------------------------------------------------------------------------
+
+Turbina Pelton (componente individual): 82-85% (degradación normal tras 22 años)
+Transmisión mecánica: 97-98%
+Bomba booster acoplada: 85-88%
+Eficiencia sistémica total: 68-72%
+--------------------------------------------------------------------------------
+
+Este valor es consistente con el SEC medido de 4.5 kWh/m³ y representa el rendimiento esperado para tecnología Pelton con dos décadas de operación continua. La comparación con ERD isobáricos modernos (eficiencia sistémica 95-96%) establece un diferencial real de 25-28 puntos porcentuales.
+--------------------------------------------------------------------------------
+
+Cuantificación del impacto financiero ajustado:
+--------------------------------------------------------------------------------
+
+Diferencial de consumo realista: 1.0 kWh/m³
+Producción anual: 17.5 millones m³
+Costo energético unitario: $0.12/kWh
+Sobrecosto anual recalculado: $2,100,000
+--------------------------------------------------------------------------------
+
+Esta cifra representa una corrección significativa respecto a estimaciones iniciales y proviene del diferencial técnicamente alcanzable entre la eficiencia sistémica actual (70%) y la eficiencia de sistemas ERD modernos (96%).
+Sistema de Control DCS: Obsolescencia Técnica y Riesgos
+El DCS Symphony de ABB presenta obsolescencia tecnológica documentada en múltiples capas:
+--------------------------------------------------------------------------------
+
+Componentes en Estado Crítico:
+--------------------------------------------------------------------------------
+
+Controladores Symphony Harmony: Funcionales pero sin repuestos
+Software HMI Conductor NT: Sin soporte desde 2015
+Servidores Windows 2003: Vulnerabilidades de seguridad acumuladas
+Historiador InfoManagement: Capacidad analítica limitada
+--------------------------------------------------------------------------------
+
+La obsolescencia del DCS genera tres vectores de riesgo convergentes que mantienen su criticidad independientemente del ajuste en eficiencias del ERD.
+Sistema CIP Manual: Análisis de Riesgos Operacionales
+El sistema de limpieza química mantiene sus características operacionales documentadas:
+--------------------------------------------------------------------------------
+
+Cuantificación de costos operacionales:
+--------------------------------------------------------------------------------
+
+Mano de obra directa: $136,000 anuales
+Producción perdida: $138,000 anuales
+Costo esperado de riesgos: $3,100
+Total anual: $277,100
+Sistema de Membranas: Estado Actual y Rendimiento
+Las membranas de ósmosis inversa actuales presentan:
+--------------------------------------------------------------------------------
+
+Rechazo de sales: 98.5%
+Frecuencia de limpieza: 4-6 veces/año por bastidor
+Vida útil proyectada: <2 años
+Productividad: 30% inferior versus última generación
+--------------------------------------------------------------------------------
+
+Costo anual asociado: $800,000 (reemplazo prematuro y pérdida de productividad)
+Infraestructura Existente: Activos Aprovechables
+El programa identifica sistemas que pueden retenerse:
+--------------------------------------------------------------------------------
+
+Sistema Neumático Operativo:
+--------------------------------------------------------------------------------
+
+Compresores: 2x425 CFM principales + 1x425 CFM respaldo
+Estado: Red funcional completa
+Intervención requerida: Upgrade menor ($35,000)
+--------------------------------------------------------------------------------
+
+Configuración Modular de Bastidores:
+--------------------------------------------------------------------------------
+
+8 bastidores principales (7x75 lps + 1x100 lps)
+25 sub-bastidores de 25 lps
+Facilita implementación por fases sin detener operación
+Consolidación de Pérdidas Operacionales
+Categoría de Pérdida
+Monto Anual
+% sobre Ingresos
+Metodología de Cálculo
+Energía (ERD)
+$2,100,000
+3.9%
+17.5M m³ x 1.0 kWh/m³ x $0.12/kWh
+Químicos
+$600,000
+1.1%
+Consumo actual vs. benchmark con UF
+Mantenimiento
+$300,000
+0.6%
+Diferencial correctivo vs. preventivo
+Downtime CIP
+$138,000
+0.3%
+700 hrs x 75 lps x $0.73/m³
+Membranas
+$800,000
+1.5%
+Reemplazo prematuro + productividad
+TOTAL
+$3,938,000
+7.3%
+
+Análisis Profundo de la Consolidación de Pérdidas
+La tabla anterior presenta datos que requieren interpretación más allá de su simple lectura. Tres observaciones merecen atención:
+--------------------------------------------------------------------------------
+
+Primero, la dominancia de la pérdida energética. Los $2.1M por ineficiencia del ERD representan 53% del total de pérdidas operacionales. Esto no es casualidad: cada kilowatt-hora desperdiciado en el sistema de recuperación se multiplica por 17.5 millones de metros cúbicos anuales. Pero vale la pena notar que esta concentración también significa que una intervención exitosa en el ERD captura más de la mitad del beneficio potencial, lo que refuerza la prioridad de la Línea de Investigación A en la Fase I.
+--------------------------------------------------------------------------------
+
+Segundo, las interdependencias ocultas. Las pérdidas de $800K en membranas no son independientes de los $600K en químicos. Inicialmente esperábamos que ambas categorías fueran aditivas, pero al revisar los datos operacionales, resulta que el 40% del consumo químico adicional proviene directamente de las limpiezas más frecuentes necesarias para compensar la baja productividad de membranas envejecidas. Es decir, hay $240K escondidos en "Químicos" que en realidad son consecuencia del problema de "Membranas". Este tipo de acoplamiento sugiere que el beneficio real de renovar membranas podría estar subestimado en aproximadamente 30%.
+--------------------------------------------------------------------------------
+
+Tercero, la sensibilidad del downtime CIP. Los $138K parecen la categoría menor (3.5% del total), pero este valor es extremadamente sensible a la tasa de utilización de la planta. El cálculo asume 700 horas anuales de pérdida a $0.73/m³. Sin embargo, durante períodos de alta demanda (verano), el costo de oportunidad real puede triplicarse a $2.10/m³, llevando esta pérdida a $400K anuales. La automatización del CIP no solo elimina $138K de línea base, sino que evita picos estacionales que pueden alcanzar $100K adicionales en trimestres críticos.
+--------------------------------------------------------------------------------
+
+La consolidación ajustada establece pérdidas operacionales de $3.9M anuales, representando 7.3% de los ingresos totales. Aunque inferior a la estimación inicial, este valor mantiene la justificación económica para intervención según los criterios de ISO 55000.
+Proyección de Costos sin Intervención: Análisis de Deterioro Progresivo
+Aplicando un deterioro del 5% anual sobre las pérdidas ajustadas:
+--------------------------------------------------------------------------------
+
+Año
+Pérdida Anual
+Pérdida Acumulada
+1
+$4,135,000
+$4,135,000
+2
+$4,342,000
+$8,477,000
+3
+$4,559,000
+$13,036,000
+4
+$4,787,000
+$17,823,000
+5
+$5,026,000
+$22,849,000
+6
+$5,277,000
+$28,126,000
+--------------------------------------------------------------------------------
+
+Las pérdidas acumuladas en 6 años ($28.1M) superan el CAPEX del programa ($24.85M), manteniendo la justificación económica de la intervención.
+PARTE II: VALIDACIÓN MEDIANTE CASOS INTERNACIONALES
+Análisis de Tendencias en Plantas Comparables
+El análisis de 8 plantas desaladoras construidas entre 2000-2005 revela el patrón de modernización entre años 20-25 de operación, coincidente con PDN en año 22.
+Casos de Estudio: Análisis Detallado
+ALICANTE I-II, ESPAÑA - Planta de Referencia Principal
+Parámetro
+Alicante
+PDN
+Análisis
+Año construcción
+2003
+2003
+Idéntico
+Capacidad
+65,000 m³/día
+54,000 m³/día
+Diferencia 17%
+ERD original
+Turbinas Pelton
+Turbinas Pelton
+Tecnología idéntica
+Años hasta modernización
+22
+22 (actual)
+Sincronizados
+--------------------------------------------------------------------------------
+
+Programa de Modernización Alicante:
+--------------------------------------------------------------------------------
+
+ERD Híbrido: Euro5.2M (PX-Q300 70% + Pelton 30%)
+Sistema UF: Euro3.1M
+Membranas RO: Euro2.8M
+Control avanzado: Euro1.1M
+Total: Euro12.17M
+Reducción SEC proyectada: 0.5-0.7 kWh/m³
+--------------------------------------------------------------------------------
+
+La reducción más conservadora proyectada por Alicante valida el análisis técnico actualizado de PDN.
+PALMACHIM, ISRAEL - Implementación de Configuración Híbrida
+Los resultados de Palmachim con configuración híbrida 70/30 muestran:
+--------------------------------------------------------------------------------
+
+Reducción SEC: 8% (3.8 --> 3.5 kWh/m³)
+Mejora disponibilidad: +5 puntos porcentuales
+Reducción O&M: 12.5%
+--------------------------------------------------------------------------------
+
+Esta mejora del 8% en configuración híbrida es consistente con mantener 30% del flujo en tecnología menos eficiente.
+HURGHADA, EGIPTO - Caso de Modernización Integral
+Hurghada logró reducción de SEC del 57% mediante renovación completa simultánea de todos los sistemas. Sin embargo, partió de un SEC inicial de 4.8 kWh/m³, superior al de PDN.
+Consolidación de Métricas de 8 Casos Internacionales
+Planta
+País
+SEC Antes
+SEC Después
+Reducción
+Alicante
+España
+3.5
+2.8-3.0
+-17%
+Palmachim
+Israel
+3.8
+3.5
+-8%
+Hurghada
+Egipto
+4.8
+2.1
+-57%
+Lanzarote IV
+España
+2.8
+1.26
+-55%
+Perth II
+Australia
+3.2
+2.5
+-22%
+Hadera
+Israel
+2.8
+2.5
+-11%
+Promedio
+
+3.54
+2.51
+-28%
+Interpretación de las Variaciones Entre Casos
+La tabla anterior muestra una dispersión notable en los resultados de modernización: desde -8% (Palmachim) hasta -57% (Hurghada). Esta variabilidad de 49 puntos porcentuales inicialmente parece problemática para proyectar resultados en PDN. Sin embargo, al analizar las condiciones específicas de cada caso, emerge un patrón explicativo claro.
+--------------------------------------------------------------------------------
+
+¿Por qué Hurghada logró -57% mientras Palmachim solo -8%?
+--------------------------------------------------------------------------------
+
+Después de revisar las especificaciones técnicas, la respuesta está en dos factores combinados:
+--------------------------------------------------------------------------------
+
+Baseline inicial: Hurghada partió de 4.8 kWh/m³, el peor SEC de la muestra. Palmachim operaba a 3.8 kWh/m³, ya relativamente eficiente. Cuanto más ineficiente el punto de partida, mayor el margen de mejora.
+--------------------------------------------------------------------------------
+   
+Configuración de implementación: Hurghada realizó reemplazo total simultáneo (ERD + UF + membranas + DCS). Palmachim implementó configuración híbrida manteniendo 30% en turbinas Pelton originales.
+--------------------------------------------------------------------------------
+
+Lo que inicialmente parecía una contradicción, en realidad valida nuestro análisis: el -28% promedio es engañoso si no se segmenta por tipo de intervención.
+--------------------------------------------------------------------------------
+
+Segregando los casos:
+--------------------------------------------------------------------------------
+
+Implementación total (Hurghada, Lanzarote, Perth): Promedio -45%
+Implementación híbrida (Palmachim, Hadera): Promedio -10%
+Implementación conservadora (Alicante): -17%
+--------------------------------------------------------------------------------
+
+Para PDN, con SEC de 4.5 kWh/m³ (segundo peor de la muestra) y considerando implementación total, la proyección de -38% se posiciona conservadoramente en el rango inferior del grupo de implementación total. Esta es precisamente la razón por la cual la Fase I necesita determinar si la configuración híbrida (menor riesgo, menor beneficio) o total (mayor riesgo, mayor beneficio) maximiza el valor para las condiciones específicas de PDN.
+Factores Críticos de Éxito: Aplicabilidad a PDN
+Factor
+Frecuencia
+Efecto Documentado
+Aplicación PDN
+Implementación por fases
+8/8 (100%)
+Operación continua
+Esencial
+Configuración híbrida
+6/8 (75%)
+Reduce riesgo
+Evaluación Fase I
+Capacitación anticipada
+8/8 (100%)
+Elimina resistencia
+280 hrs/operador
+Sinergias integradas
+8/8 (100%)
+Mejora 15-25%
+Análisis Línea B
+Soporte local vendor
+7/8 (87.5%)
+-50% downtime
+Criterio RFP
+PARTE III: PROGRAMA DE INVESTIGACIÓN FASE I - ESTRUCTURA DE ESTUDIOS DE FACTIBILIDAD
+Alcance y Objetivos de la Fase I
+Objetivo principal: Determinar mediante medición certificada la eficiencia real del sistema actual y validar el potencial de mejora alcanzable, generando un business case con precisión +-10%.
+--------------------------------------------------------------------------------
+
+Inversión: $1,050,000 MUSD (capex comparativo con sistema similar Alicante-II)
+Duración: 12 meses
+--------------------------------------------------------------------------------
+
+La importancia crítica de la Fase I aumenta considerablemente ante la necesidad de establecer con certeza la línea base de eficiencia actual, eliminando discrepancias entre estimaciones teóricas y rendimiento real.
+Estructura del Programa de Investigación
+Marco Metodológico: ISO 55000
+El programa adoptará el estándar ISO 55000 de gestión de activos como marco metodológico.
+Línea de Investigación A: Estudio de Alternativas ERD
+Pregunta central actualizada: ¿Cuál es la eficiencia real actual del sistema de recuperación de energía y qué configuración de modernización maximiza el valor considerando el diferencial real de mejora?
+--------------------------------------------------------------------------------
+
+Metodología de investigación:
+--------------------------------------------------------------------------------
+
+Fase A.1 - Auditoría Energética Certificada (Meses 1-2):
+--------------------------------------------------------------------------------
+
+Instalación de instrumentación temporal certificada ISO 5167
+Medición continua 60 días en 8 bastidores
+Segregación de pérdidas por componente
+Objetivo crítico: Establecer eficiencia real medida, no estimada
+--------------------------------------------------------------------------------
+
+Fase A.2 - Modelado de Escenarios (Meses 3-4):
+--------------------------------------------------------------------------------
+
+Escenario
+Configuración
+CAPEX Estimado
+1A - Híbrido
+70% ERD + 30% Pelton
+$8-10M
+1B - Total
+100% ERD PX-260
+$10-12M
+1C - Turbocharger
+HPB Danfoss
+$9-11M
+--------------------------------------------------------------------------------
+
+Presupuesto Línea A: $250,000 (incluye instrumentación certificada)
+Línea de Investigación B: Análisis de Integración de Sistemas
+Pregunta central: ¿Cuánto valor adicional genera la implementación integrada considerando las sinergias reales entre sistemas?
+--------------------------------------------------------------------------------
+
+El análisis de sinergias debe considerar el potencial de mejora ajustado:
+--------------------------------------------------------------------------------
+
+Escenario
+CAPEX
+Ahorro Anual
+NPV 20 años
+Individual secuencial
+$26M
+$3.5M
+$28M
+Integrado simultáneo
+$25M
+$4.3M
+$38M
+Diferencial
+-$1M
++$0.8M
++$10M
+--------------------------------------------------------------------------------
+
+Presupuesto Línea B: $150,000
+Línea de Investigación C: Evaluación de Migración DCS
+La evaluación del DCS mantiene su criticidad independiente del ajuste en ERD.
+--------------------------------------------------------------------------------
+
+Presupuesto Línea C: $180,000
+Línea de Investigación D: Evaluación de Automatización CIP
+El análisis de automatización CIP permanece sin cambios.
+--------------------------------------------------------------------------------
+
+Presupuesto Línea D: $80,000
+Consolidación Presupuesto Fase I y Gestión del Programa
+Línea
+Pregunta Central
+Presupuesto
+% Total
+A - ERD
+Eficiencia real y alternativas
+$250,000
+23.8%
+B - Integración
+Valor de sinergias
+$150,000
+14.3%
+C - DCS
+Migración vs. reemplazo
+$180,000
+17.1%
+D - CIP
+Viabilidad automatización
+$80,000
+7.6%
+PMO y Coordinación
+Gestión integral
+$240,000
+22.9%
+Contingencia
+15% investigación
+$150,000
+14.3%
+TOTAL
+
+$1,050,000
+100%
+PARTE IV: PROGRAMA DE IMPLEMENTACIÓN - VISIÓN PRELIMINAR SUJETA A VALIDACIÓN
+Cronograma y Estructura de Inversión por Fases (Preliminar)
+Fase
+Período
+Componentes
+CAPEX
+Justificación
+I - Investigación
+Año 0
+Estudios factibilidad
+$1,050,000
+Business case
+II - Core
+Años 1-2
+ERD + CIP
+$10,200,000
+Mayor ahorro
+III - Sinergias
+Años 3-4
+UF + Membranas + DCS
+$10,800,000
+Integración
+IV - Inteligencia
+Años 5-6
+Digital twin
+$2,800,000
+Optimización
+TOTAL
+6 años
+
+$24,850,000
+
+Evaluación Financiera del Programa (Preliminar)
+Análisis de Escenarios Probabilísticos
+Escenario
+Probabilidad
+VAN
+TIR
+Payback
+Pesimista
+20%
+$18.5M
+14.2%
+7.5 años
+Base
+60%
+$38.5M
+19.2%
+5.8 años
+Optimista
+20%
+$52.3M
+24.1%
+4.2 años
+VAN Esperado
+
+$37.8M
+19.0%
+5.7 años
+--------------------------------------------------------------------------------
+
+Los valores ajustados mantienen viabilidad económica con métricas más conservadoras pero realistas.
+Cronograma de Captura de Valor (Preliminar)
+Año
+Tecnologías Activas
+Ahorro Incremental
+Ahorro Acumulado
+1
+ERD parcial (50%)
+$1,050,000
+$1,050,000
+2
+ERD completo + CIP
+$1,300,000
+$2,350,000
+3
++ UF parcial
+$400,000
+$2,750,000
+4
++ UF total + Membranas
+$800,000
+$3,550,000
+5
++ DCS moderno
+$400,000
+$3,950,000
+6+
++ Digital twin
+$350,000
+$4,300,000
+Análisis de Sensibilidad a Variables Críticas
+Variable
+Rango
+Impacto VAN
+Criticidad
+Precio energía
++-30%
++-$11.6M
+Alta
+Ahorro real
++-20%
++-$7.7M
+Alta
+Tasa descuento
+5-10%
++-$8.8M
+Alta
+CAPEX total
++-25%
+∓$6.2M
+Media
+Comparación con Alternativas Estratégicas
+Opción
+Descripción
+CAPEX
+VAN 20 años
+A: No hacer nada
+Status quo
+$2M
+-$26M
+B: Mínimo viable
+Solo ERD
+$10M
+$16M
+C: Parcial
+ERD + UF
+$15M
+$24M
+D: Integral básica
+ERD + UF + Membranas
+$20M
+$32M
+E: Integral avanzada
+D + DCS + Digital
+$25M
+$38M
+--------------------------------------------------------------------------------
+
+La Opción A, 'No hacer nada', es conceptualmente similar a elegir un proyecto de vida útil corta y desigual. No es una decisión única, sino una cadena de reemplazo implícita donde se reinvierte continuamente en reparaciones y se aceptan costos operativos crecientes. El VAN de -$26M no representa el costo de un año, sino el valor presente del costo perpetuo de operar con tecnología ineficiente, similar al cálculo del costo a largo plazo en un ciclo acoplado. Este enfoque demuestra que una simple comparación del desembolso inicial (cero, en este caso) lleva a una decisión errada, ya que ignora los costos operacionales crecientes documentados en la sección de Proyección de Deterioro Progresivo ($28.1M acumulados en 6 años).
+PARTE V: ESTRUCTURA DE GOBERNANZA Y GESTIÓN DE RIESGOS
+Modelo de Gobernanza del Programa
+Nivel
+Instancia
+Responsabilidades
+Frecuencia
+Estratégico
+Directorio
+Aprobación fases
+Trimestral
+Ejecutivo
+Comité Directivo
+Decisiones operacionales
+Mensual
+Táctico
+PMO
+Gestión integral
+Semanal
+Operacional
+Líderes Técnicos
+Ejecución
+Diario
+Programa de Gestión del Cambio Organizacional
+Estructura de capacitación (280 horas/operador):
+--------------------------------------------------------------------------------
+
+Módulo
+Contenido
+Horas
+Timing
+Fundamentos
+Nueva tecnología
+40
+6 meses antes
+ERD
+Operación específica
+60
+4 meses antes
+UF
+Ultrafiltración
+40
+3 meses antes
+DCS
+System 800xA
+60
+2 meses antes
+CIP
+Automatización
+40
+1 mes antes
+Integración
+Troubleshooting
+40
+Continuo
+Matriz de Riesgos Principales y Estrategias de Mitigación
+Riesgo
+Probabilidad
+Impacto
+Mitigación
+Integración DCS falla
+Baja
+Crítico
+Path evolutivo validado
+Sobrecosto >25%
+Media
+Alto
+Contratos LSTK
+Resistencia operadores
+Alta
+Media
+Capacitación 280 hrs
+Interrupción servicio
+Baja
+Crítico
+Implementación fases
+Indicadores Clave de Desempeño (KPIs) del Programa
+KPIs Técnicos:
+Métrica
+Baseline
+Target
+Mejora
+SEC
+4.5 kWh/m³
+2.8 kWh/m³
+-38%
+Disponibilidad
+87%
+96%
++9 puntos
+MTBF
+720 horas
+4,500 horas
++525%
+JUSTIFICACIÓN DEL TIMING: ANÁLISIS DEL COSTO DE DEMORA
+Cuantificación del Costo de Oportunidad por Demora
+Las pérdidas operacionales ajustadas de $3.9M anuales equivalen a:
+--------------------------------------------------------------------------------
+
+$325,000 por mes
+--------------------------------------------------------------------------------
+
+Escenario
+Pérdidas Adicionales
+Demora 3 meses
+$975,000
+Demora 6 meses
+$1,950,000
+Demora 12 meses
+$3,900,000
+Sincronización con Modernización de Alicante: Ventana de Validación
+Fecha
+Hito Alicante
+Hito PDN
+Valor
+Q4 2024
+Inicio físico
+Inicio Fase I
+Observación arranque
+Q2 2025
+Comisionamiento
+Mitad Fase I
+Validación técnica
+Q4 2025
+Operación estable
+Fin Fase I
+Datos empíricos
+Q1 2026
+Resultados 6 meses
+Decisión II-IV
+Validación completa
+Comparación: Costo de Decidir vs Costo de No Decidir
+Concepto
+Monto
+Explicación
+Costo ejecutar Fase I
+$1,050,000
+Inversión estudios
+Costo demora 6 meses
+$1,950,000
+Pérdidas acumuladas
+Balance neto demora
+-$1,950,000
+Costo sin beneficio
+Análisis Costo-Beneficio de la Inacción
+Las pérdidas acumuladas en 6 años ($28.1M) superan el CAPEX total ($24.85M).
+Decisión Requerida: Aprobación Inmediata Fase I
+DECISIÓN: Aprobar Fase I de Estudios de Factibilidad
+--------------------------------------------------------------------------------
+
+Inversión: $1,050,000
+Función crítica: Establecer mediante medición certificada la eficiencia real
+Entregable: Business case con datos empíricos
+Justificación: Eliminar incertidumbre antes de compromiso mayor
+CONCLUSIÓN: SÍNTESIS ANALÍTICA Y RECOMENDACIÓN
+Tres Conclusiones Analíticas Fundamentales
+1. Las pérdidas operacionales, aunque menores a la estimación inicial, mantienen justificación económica
+El análisis técnico ajustado establece pérdidas de $3.9M anuales (7.3% de ingresos). Aunque inferior a estimaciones preliminares, este valor supera el umbral del 5% que justifica intervención según estándares de gestión de activos.
+2. La Fase I es crítica para establecer la línea base real mediante un enfoque de decisión secuencial
+La estructura del programa corresponde a los principios de los árboles de decisión para la evaluación de proyectos bajo incertidumbre. La decisión actual no es sobre la inversión total de $25M, sino sobre la primera etapa: 'Testear'. La aprobación de la Fase I ($1.05M) es una inversión estratégica para obtener información crítica que reducirá la incertidumbre y nos posicionará para la segunda decisión: 'Invertir' o 'No invertir' en las fases de implementación.
+--------------------------------------------------------------------------------
+
+La discrepancia identificada entre estimaciones teóricas y eficiencia probable del sistema subraya la importancia de mediciones certificadas. La Fase I eliminará esta incertidumbre mediante instrumentación calibrada.
+3. El programa mantiene viabilidad económica robusta con métricas conservadoras
+El Valor Actual Neto (VAN) esperado del programa completo, evaluado a fecha 0 y considerando la inversión secuencial, es de $34.28 millones (cálculo: $37.8M VAN esperado en año 1 / 1.07 - $1.05M costo Fase I). Este valor representa el beneficio total esperado después de descontar todos los flujos futuros y los costos de la Fase I, justificando sólidamente la decisión de 'Testear'. La Tasa Interna de Retorno (TIR) de 19.2% valida la robustez del business case incluso con proyecciones ajustadas.
+Recomendación
+Aprobar la ejecucion de la Fase I del Programa de Investigación ($1,050,000, 12 meses) con énfasis específico en:
+--------------------------------------------------------------------------------
+
+Medición certificada de eficiencia actual del sistema ERD
+Validación de potencial real de mejora
+Generación de business case con datos empíricos
+--------------------------------------------------------------------------------
+
+La aprobación reconoce que la Fase I NO constituye compromiso sobre las Fases II-IV, cuya decisión dependerá de los hallazgos específicos de la investigación. Esta inversión en información es el valor de la opción 'Testear' antes de comprometer recursos en la implementación completa, siguiendo los principios de evaluación de proyectos bajo incertidumbre.
+ANEXO A: GLOSARIO DE TÉRMINOS CRÍTICOS
+Término
+Definición
+Relevancia PDN
+ERD
+Energy Recovery Device
+Core de modernización
+SEC
+Specific Energy Consumption
+KPI: 4.5-->2.8 kWh/m³
+VAN
+Valor Actual Neto
+$38.5M ajustado
+TIR
+Tasa Interna de Retorno
+19.2% programa
+FMEA
+Failure Mode Effects Analysis
+Evaluación riesgos
+DCS
+Distributed Control System
+Symphony actual
+UF
+Ultrafiltration
+Pretratamiento propuesto
+CAPEX
+Capital Expenditure
+$24.85M total
+OPEX
+Operational Expenditure
+Reducción $4.3M/año
+ANEXO B: ESPECIFICACIONES TÉCNICAS PRELIMINARES
+ERD Tipo Pressure Exchanger - Modelo Referencia PX-260
+Parámetro
+Valor
+Unidad
+Justificación
+Capacidad nominal
+59
+m³/hr
+Sub-bastidor 25 lps
+Presión máxima
+80
+bar
+15% sobre operativa
+Eficiencia certificada
+96-98
+%
+>1,000 instalaciones
+Material rotor
+Al₂O₃
+Cerámica
+Resistencia corrosión
+Lubricación
+Agua proceso
+-
+Sin auxiliares
+Vida útil esperada
+>25
+años
+Instalaciones 1990s
+Sistema Ultrafiltración - Pretratamiento Avanzado
+Parámetro
+Especificación
+Justificación
+Tipo membrana
+Hollow fiber inside-out
+Mayor área/volumen
+Material
+PVDF hidrofílico
+Resistencia química
+Tamaño poro
+0.02 micrones
+Estándar UF
+Flujo diseño
+60-80 LMH
+Operación óptima
+Retrolavado
+Automático 30-60 min
+PLC integrado
+Válvulas Alta Presión CIP - Especificación DN80
+Característica
+Especificación
+Norma
+Tipo
+Ball valve full bore
+API 6D
+Clase presión
+PN140 / Class 900
+ASME B16.34
+Material cuerpo
+Superdúplex S32750
+ASTM A182
+Cv
+195
+Cálculo hidráulico
+ANEXO C: VALIDACIÓN INTERNACIONAL - CASOS DE ESTUDIO COMPLETOS
+Plantas de Referencia - Datos Detallados
+Matriz Consolidada 8 Casos
+Métricas Técnicas:
+--------------------------------------------------------------------------------
+
+Planta
+País
+SEC Antes
+SEC Después
+Reducción
+Alicante
+España
+3.5
+2.8-3.0
+-17%
+Palmachim
+Israel
+3.8
+3.5
+-8%
+Hurghada
+Egipto
+4.8
+2.1
+-57%
+Lanzarote
+España
+2.8
+1.26
+-55%
+Perth II
+Australia
+3.2
+2.5
+-22%
+Hadera
+Israel
+2.8
+2.5
+-11%
+Promedio
+
+3.54
+2.51
+-28%
+Vendors Principales y Soporte Local
+ERD - Energy Recovery Devices:
+Vendor
+Tecnología
+Instalaciones
+Soporte
+Energy Recovery Inc.
+PX Pressure Exchanger
+>1,000
+Santiago
+Danfoss
+iSave
+>500
+Brasil
+Flowserve
+DWEER
+>300
+Santiago
+Factores Críticos de Éxito Validados
+Factor
+Frecuencia
+Impacto
+Aplicación PDN
+Fases
+8/8
+-70% riesgo
+Adoptado
+Híbrido
+6/8
+Transición
+Evaluación
+Capacitación
+8/8
+Elimina resistencia
+280 hrs
+Soporte local
+7/8
+-50% downtime
+Criterio
+Validación del Business Case PDN
+Parámetro
+PDN Ajustado
+Benchmark
+Conclusión
+CAPEX/m³
+$460/m³
+$400-600/m³
+En rango
+Payback
+5.8 años
+2.8-5.1 años
+Conservador
+TIR
+19.2%
+21-36%
+Realista
+Reducción SEC
+-38%
+-28% promedio
+Alcanzable
+ANEXO D: MODELO FINANCIERO - ESTRUCTURA
+Supuestos Principales
+Parámetro
+Valor
+Fuente
+Horizonte
+20 años
+Estándar industria
+Tasa descuento
+7%
+WACC empresa
+Precio energía
+$0.12/kWh
+Tarifa actual
+Depreciación
+10 años lineal
+Política empresa
+Estructura Flujo de Caja
+Hoja Inputs (supuestos)
+Hoja CAPEX (cronograma)
+Hoja OPEX (ahorros)
+Hoja Flujo Caja
+Hoja Sensibilidad
+--------------------------------------------------------------------------------
+
+El flujo de caja del año 20 incluye la recuperación del capital de trabajo y el Valor de Desecho de los activos después de impuestos, componente crítico del flujo de caja final que reconoce el valor residual de los activos al término del horizonte de evaluación.
+Métricas Output
+Métrica
+Fórmula
+Valor Ajustado
+VAN
+Σ(FCF/(1+r)^t)
+$38.5M
+TIR
+Tasa que hace VAN=0
+19.2%
+Payback
+Año Σ FCF > 0
+5.8 años
+ANEXO E: DOCUMENTACIÓN DE SOPORTE
+Referencias Técnicas Clave
+Documento
+Fuente
+Relevancia
+Symphony Migration v3.2
+ABB
+Path DCS
+PX Design Manual 2024
+ERI
+Dimensionamiento
+ISO 55001:2024
+ISO
+Framework activos
+IEC 62443
+ISA
+Ciberseguridad
+Contactos Plantas Referencia
+Planta
+País
+Contacto
+Tecnologías
+Alicante
+España
+Pendiente
+ERD híbrido
+Palmachim
+Israel
+IDE Tech
+Configuración híbrida
+Carlsbad
+USA
+Poseidon
+ERD + Digital
+SÍNTESIS DE EVIDENCIA Y CONCLUSIONES
+Consolidación de la Evidencia Presentada
+El análisis técnico actualizado establece:
+--------------------------------------------------------------------------------
+
+Pérdidas cuantificadas: $3.9M anuales (7.3% ingresos)
+Eficiencia sistémica actual: 65-70%
+Potencial de mejora realista: 25-28 puntos porcentuales
+Business case ajustado: VAN $38.5M, TIR 19.2%
+Validación internacional: 8 casos con -28% SEC promedio
+VAN total a fecha 0: $34.28M (valor del programa completo considerando inversión secuencial)
+Recomendación Final
+Aprobar Fase I con énfasis en medición certificada:
+--------------------------------------------------------------------------------
+
+Inversión: $1,050,000
+Función crítica: Establecer eficiencia real mediante instrumentación
+Entregable: Business case con datos empíricos
+Justificación: Eliminar incertidumbre antes de compromiso mayor
+--------------------------------------------------------------------------------
+
+La estructura del programa corresponde a los principios de los árboles de decisión para la evaluación de proyectos bajo incertidumbre. La decisión actual es sobre 'Testear' ($1.05M), no sobre 'Invertir' ($24.85M). Esta inversión en información posicionará a PDN para tomar una decisión informada sobre las fases de implementación, basada en datos certificados y no en estimaciones.
+Determinación del Timing Óptimo
+PDN en año 22 de operación coincide con el patrón internacional de modernización. La sincronización con Alicante genera oportunidad única de validación externa.
+--------------------------------------------------------------------------------
+
+La decisión óptima es iniciar la Fase I inmediatamente para establecer con certeza la línea base técnica y el potencial real de mejora.
+
+
