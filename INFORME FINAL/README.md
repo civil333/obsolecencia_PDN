@@ -84,12 +84,13 @@ Ver: **[INFORME-COMPLETO.md](INFORME-COMPLETO.md)**
      - Sistema CIP Manual
      - Sistema de Membranas
      - Infraestructura Existente
+     - Riesgos Ocultos Identificados en Plantas Gemelas (Ashkelon)
    - 2.3 Consolidación de Pérdidas Operacionales
    - 2.4 Proyección de Costos sin Intervención
 
 3. **PARTE II: VALIDACIÓN MEDIANTE CASOS INTERNACIONALES**
    - 3.1 Análisis de Tendencias en Plantas Comparables
-   - 3.2 Casos de Estudio (Alicante, Palmachim, Hurghada)
+   - 3.2 Casos de Estudio (Alicante, Ashkelon, Palmachim, Hurghada)
    - 3.3 Consolidación de Métricas de 8 Casos Internacionales
    - 3.4 Factores Críticos de Éxito
 
@@ -164,8 +165,10 @@ Después de **22 años de operación**, la PDN presenta:
 ### Justificación del Programa
 
 - **Patrón internacional**: 8 plantas similares (2000-2005) han ejecutado modernización en año 20-25
-- **Caso de referencia**: Alicante I-II (España) - construcción 2003, modernización 2024-2025 (€12.17M)
-- **Ventana de oportunidad**: Sincronización con Alicante permite validación externa de tecnologías y resultados
+- **Casos de referencia complementarios**:
+  - **Alicante I-II** (España) - construcción 2003, modernización 2024-2025: Validación de **timing**
+  - **Ashkelon** (Israel) - construcción 2003, 20 años operación documentada: Validación de **experiencia operacional**
+- **Ventana de oportunidad**: Sincronización con modernizaciones permite validación externa de tecnologías y riesgos
 
 ---
 
@@ -198,8 +201,8 @@ Decisión Actual (Año 0)
 
 1. **Aprobación Directorio**: Fase I - Estudios de Factibilidad ($1.05M)
 2. **Establecimiento Gobernanza**: Formar Comité Directivo del Programa
-3. **Inicio Fase I**: Auditoría energética certificada y estudios técnicos (12 meses)
-4. **Validación Externa**: Monitoreo resultados Alicante I-II (Q2-Q4 2025)
+3. **Inicio Fase I**: Auditoría energética certificada y estudios técnicos preventivos (12 meses)
+4. **Validación Externa**: Monitoreo resultados Alicante I-II + aplicación lecciones Ashkelon (Q2-Q4 2025)
 5. **Decisión Go/No-Go**: Aprobación Fases II-IV basada en resultados Fase I (Q1 2026)
 
 ---

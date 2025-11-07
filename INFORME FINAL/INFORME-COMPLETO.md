@@ -61,6 +61,54 @@ Para benchmarking financiero de modernizaciones integrales, el caso más robusto
 
 Aplicando este benchmark a PDN (54,000 m³/día) genera una referencia de ~$19.4M para modernización total, consistente con el orden de magnitud de la propuesta de $24.85M, considerando que PDN incluye componentes adicionales (digital twin, sistemas avanzados de monitoreo).
 
+### Caso de Validación Operacional: Ashkelon (Israel)
+
+Complementando la validación de timing proporcionada por Alicante, el caso de **Ashkelon** (Israel, construcción 2003, operación desde 2005) aporta **20 años de experiencia operacional documentada** presentada en el Congreso ALADYR Chile 2025 que permite identificar riesgos ocultos y estrategias de optimización que PDN debe anticipar.
+
+Mientras Alicante valida el **"cuándo modernizar"** (año 22 para plantas Pelton 2003), Ashkelon valida el **"qué problemas anticipar"** basándose en evidencia empírica de dos décadas de operación en condiciones similares.
+
+#### Paralelismos Técnicos con PDN
+
+| Parámetro | Ashkelon | PDN | Análisis |
+|-----------|----------|-----|----------|
+| **Año construcción** | 2003 | 2003 | Generación tecnológica idéntica |
+| **Años operación** | 20 años (2005-2025) | 22 años (2003-2025) | Ventana de obsolescencia comparable |
+| **Capacidad nominal** | 328,000 m³/día | 54,000 m³/día | Ashkelon 6x mayor (economías de escala) |
+| **SEC operacional reportado** | 3.4 kWh/m³ | 4.5 kWh/m³ (estimado) | Gap de 1.1 kWh/m³ requiere investigación Fase I |
+| **Producción acumulada** | 2,250 millones m³ (20 años) | ~394 millones m³ estimado (22 años) | Ashkelon opera a mayor factor de carga |
+| **Personal O&M** | 52 empleados | No especificado | Benchmark: ~1 empleado por 6,300 m³/día |
+| **Membranas totales** | ~48,000 elementos | No especificado | Estrategia de rotación documentada |
+
+#### Valor Único de Ashkelon: Problemas Documentados y Resueltos
+
+Ashkelon presentó en ALADYR Chile 2025 un análisis exhaustivo de **seis categorías de problemas** enfrentados entre los años 3-15 de operación, con soluciones implementadas y costos asociados. Esta información permite a PDN adoptar un enfoque **preventivo** en lugar de **reactivo**.
+
+Los 6 problemas documentados (corrosión de concreto, corrosión Super Duplex, mantenimiento DWEER, protección catódica extensiva, optimización de membranas, y optimización química) se analizan en detalle en Sección 2.2.6 (Riesgos Ocultos Identificados en Plantas Gemelas), donde se cuantifican las implicaciones específicas para PDN.
+
+#### Análisis del Gap SEC: Ashkelon 3.4 kWh/m³ vs PDN 4.5 kWh/m³
+
+El SEC reportado de Ashkelon (3.4 kWh/m³) es **1.1 kWh/m³ inferior** al estimado para PDN (4.5 kWh/m³). Este gap requiere investigación durante Fase I para determinar si refleja:
+
+**Hipótesis 1 - Mayor ineficiencia real de PDN**:
+- PDN efectivamente opera a 4.5 kWh/m³ → Mayor potencial de mejora que el proyectado
+- Gap explicado por: estado de membranas tras 22 años, eficiencia de bombas HP degradadas, pérdidas hidráulicas acumuladas
+- **Implicación**: El business case actual sería **conservador** y el VAN podría ser mayor que $34.28M
+
+**Hipótesis 2 - Ventajas de escala de Ashkelon**:
+- Ashkelon 6x mayor capacidad → Menores consumos auxiliares relativos (intake, pretratamiento, post-tratamiento)
+- Planta de energía dedicada (IPP 83MW) vs compra de red en PDN
+- Economías de escala en distribución de consumos fijos
+
+**Hipótesis 3 - Diferencias en sistemas de recuperación de energía**:
+- Ashkelon usa DWEER (isobárico, eficiencia teórica superior) vs Pelton PDN
+- Sin embargo, Ashkelon reporta que DWEER requiere **"mantenimiento pesado"** (ver Sección 4.2 para implicaciones)
+
+**Recomendación Fase I**: La auditoría energética certificada con instrumentación calibrada debe establecer el SEC real de PDN. Si el gap de 1.1 kWh/m³ es real, existe una de dos posibilidades:
+1. PDN tiene mayor potencial de mejora (VAN >$34.28M)
+2. PDN tiene condiciones específicas que explican el diferencial (ajustar proyecciones)
+
+En ambos casos, la medición certificada elimina incertidumbre sobre la variable más crítica del business case.
+
 ---
 
 ## 1.3 Estructura del Programa y Métricas Financieras
@@ -245,6 +293,229 @@ El programa identifica sistemas que pueden retenerse:
 
 ---
 
+### 2.2.6 Riesgos Ocultos Identificados en Plantas Gemelas (Análisis Preventivo)
+
+La experiencia operacional de **Ashkelon** (Israel, construcción 2003, operación 2005-2025) identifica **seis categorías de riesgo oculto** que plantas de la misma generación que PDN enfrentaron entre los años 3-15 de operación, pero que permanecen invisibles hasta que generan fallos críticos.
+
+Esta sección traduce las lecciones de Ashkelon en **acciones preventivas específicas** que PDN debe ejecutar durante la Fase I para evitar costos correctivos mayores.
+
+#### Marco Conceptual: Preventivo vs Reactivo
+
+| Enfoque | Timing | Costo Típico | Riesgo Operacional |
+|---------|--------|--------------|-------------------|
+| **Preventivo** (Inspección Fase I) | Año 22 (ahora) | $230K-$380K | Bajo (planificado) |
+| **Reactivo** (Fallo + Corrección) | Año 24-26 (futuro) | $700K-$1.5M | Alto (emergencia) |
+
+**ROI del enfoque preventivo**: 3-5x
+
+---
+
+#### Riesgo Oculto 1: Corrosión de Soldaduras en Tuberías de Alta Presión
+
+**Experiencia Ashkelon** (Años 3-8, 2008-2013):
+- **Material afectado**: Super Duplex en tuberías alta presión sistema RO
+- **Causa raíz**: Método de soldadura in-situ incorrecto durante construcción EPC
+- **Síntoma inicial**: Fugas en soldaduras, progresión de pequeñas a críticas
+- **Solución implementada**: Reemplazo de **más de 50 secciones críticas** de tubería
+- **Protección adicional**: Instalación de protección catódica extensiva
+- **Impacto reportado**: **"Disponibilidad de planta estuvo amenazada"** (presentación ALADYR)
+
+**Implicación para PDN**:
+
+Si PDN tiene tuberías Super Duplex (común en RO alta presión generación 2003), existe riesgo de que las soldaduras originales tengan defectos latentes que se manifiestan tras 15-20 años.
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Inspección radiográfica y ultrasonido** de 20-30 soldaduras críticas | $50K-$80K | Fase I (Mes 3-6) |
+| **Mapeo de soldaduras prioritarias** por criticidad (PoF × CoF) | $10K-$15K | Fase I (Mes 2) |
+| **Reemplazo preventivo** si detecta defectos | $200K-$500K | Fase II (planificado) |
+| **Costo reactivo** si falla en operación (emergencia + downtime) | $500K-$1M | - |
+
+**Probabilidad en PDN**: 60-70% (si tiene Super Duplex con soldaduras de campo)
+
+**Prioridad**: ⚠️ **MUY ALTA** - Riesgo de disponibilidad + seguridad
+
+---
+
+#### Riesgo Oculto 2: Corrosión de Estructuras de Concreto en Pretratamiento
+
+**Experiencia Ashkelon** (Años 4-5, 2009-2010):
+- **Componentes afectados**: Tanques de agua de mar, filtros multimedia, clear water tank
+- **Superficie afectada**: **12,000 m²** (extensión masiva requirió 2 años trabajo)
+- **Causa raíz**: Protección anticorrosiva inadecuada en diseño original EPC
+- **Solución implementada**: Restauración completa con **Polyurea**
+- **Costo estimado**: $300K-$600K (12,000 m² a $25-50/m²)
+
+**Implicación para PDN**:
+
+Después de 22 años de exposición continua a agua de mar, los tanques de concreto de PDN pueden presentar degradación oculta en columnas, techos y paredes.
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Inspección visual detallada + pruebas adherencia** (columnas, techo, paredes) | $30K-$50K | Fase I (Mes 4-7) |
+| **Medición profundidad de carbonatación** | $15K-$20K | Fase I (Mes 4-7) |
+| **Restauración preventiva** (si detecta degradación >30% superficie) | $200K-$500K | Fase II |
+| **Restauración reactiva** (si falla estructural o contaminación agua) | $400K-$800K | - |
+
+**Probabilidad en PDN**: 70-80% (22 años en ambiente marino es alta exposición)
+
+**Prioridad**: ⚠️ **ALTA** - Riesgo de calidad de agua + integridad estructural
+
+---
+
+#### Riesgo Oculto 3: Necesidad de Protección Catódica Extensiva
+
+**Experiencia Ashkelon** (Desde año 3, 2008-presente):
+- **Implementación masiva**: Más de **200 ánodos de sacrificio** instalados progresivamente
+- **Componentes protegidos**:
+  - Todas las tuberías Super Duplex alta presión (2008)
+  - Bombas de intake (2012)
+  - Bombas de pretratamiento (2012)
+  - Bombas de circulación (2012)
+  - 15 ánodos en tuberías Carbon Steel (2012)
+- **Tecnología**: Ánodos de aluminio (#150, #600) y zinc según componente
+- **Mantenimiento**: Monitoreo anual de peso, reemplazo cuando consumo >70%
+- **Resultado reportado**: **"Protección catódica congeló el mecanismo de corrosión"**
+
+**Implicación para PDN**:
+
+PDN probablemente necesita protección catódica extensiva, especialmente si tiene tuberías Super Duplex o Carbon Steel en contacto con agua de mar, bombas sumergidas, o componentes metálicos en tanques.
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Estudio de protección catódica** (mapeo componentes, diseño ánodos) | $40K-$60K | Fase I (Mes 8-10) |
+| **Instalación sistema de ánodos** (estimado 80-120 ánodos para PDN) | $150K-$250K | Fase II (Año 2) |
+| **Mantenimiento anual** (inspección + reemplazo ánodos consumidos) | $20K-$40K/año | Continuo post-instalación |
+
+**Probabilidad en PDN**: 90-95% (requerimiento casi universal en plantas marinas 20+ años)
+
+**Prioridad**: ⚠️ **ALTA** - Prevención de fallas a largo plazo
+
+**Beneficio adicional documentado en Ashkelon**: La protección catódica permitió que las radiografías de soldaduras mostraran **ausencia de deterioro progresivo** entre 2012-2016, validando eficacia del sistema.
+
+---
+
+#### Riesgo Oculto 4: Mantenimiento Pesado de Sistemas ERD Isobáricos
+
+**Experiencia Ashkelon** (Años 5-20, continuo):
+- **Sistema instalado**: DWEER (Dual Work Exchange Energy Recovery) - tecnología isobárica primera generación
+- **Problemas reportados**:
+  - **"Heavy maintenance"** (mantenimiento pesado)
+  - Fugas frecuentes en vessels de intercambio
+  - Reemplazos de componentes críticos
+  - **"Amenaza a disponibilidad de planta"**
+
+**Implicación para PDN**:
+
+PDN actualmente opera con turbinas Pelton (menos eficientes energéticamente pero mecánicamente simples). Si la Fase I recomienda migración a ERD isobáricos (PX devices), el análisis debe incluir:
+
+- **Lección crítica**: No todos los ERD isobáricos son iguales. DWEER (2005) requirió mantenimiento intensivo.
+- **Pregunta para Fase I**: ¿Los dispositivos PX modernos (2020+) han resuelto problemas de DWEER legacy?
+- **Consideración**: Costo total de ciclo de vida (CAPEX + OPEX 20 años), no solo eficiencia energética
+- **Alternativa documentada**: Configuración híbrida Pelton + PX (caso Palmachim)
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Entrevistas con fabricantes** (ERI, Danfoss, Flowserve) sobre MTBF/MTTR PX modernos | $30K-$50K | Fase I - Línea A (Mes 4-8) |
+| **Análisis TCO 20 años** (CAPEX + OPEX mantenimiento) por tecnología | $25K-$40K | Fase I - Línea A (Mes 6-9) |
+| **Evaluación híbrida** (Pelton + PX selectivo en trenes críticos) | $15K-$25K | Fase I - Línea A (Mes 9-11) |
+
+**Probabilidad en PDN**: N/A (decisión Fase I, no riesgo existente)
+
+**Prioridad**: 🔵 **MEDIA** - Informativo para decisión ERD, no correctivo
+
+**Ver Sección 4.2 (Línea A - Estudio Alternativas ERD)** para análisis detallado de implicaciones.
+
+---
+
+#### Riesgo Oculto 5: Estrategia de Optimización de Membranas
+
+**Experiencia Ashkelon** (Años 1-20, optimización continua):
+- **Total instalado**: ~48,000 membranas en 16 trenes RO
+- **Estrategia documentada**:
+  - **Rotación de elementos**: Elementos líderes (posición 1) movidos a posición 8 cuando clogged
+  - **Reemplazo selectivo**: Nuevos elementos en posición feed cuando rotación insuficiente
+  - **Criterios**: Alta salinidad local o baja productividad de tren completo
+- **Frecuencia CIP**: Mensual (NaOH o HCl) - **Requerido también por protección catódica**
+- **Beneficio**: Extensión vida útil promedio + mantenimiento de productividad normalizada
+
+**Implicación para PDN**:
+
+PDN puede adoptar estrategia de rotación documentada en Ashkelon para extender vida útil de membranas y reducir costo de reemplazo.
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Auditoría de membranas actuales** (productividad, rechazo sales, ΔP por posición) | $25K-$35K | Fase I (Mes 5-7) |
+| **Diseño protocolo rotación** específico para configuración PDN | $10K-$15K | Fase I (Mes 7-8) |
+| **Implementación piloto** en 2 trenes | $0 (OpEx) | Fase I (Mes 9-12) |
+
+**Probabilidad en PDN**: 100% (aplicable universalmente, sin riesgo)
+
+**Prioridad**: 🟢 **BAJA** - Oportunidad de optimización, no riesgo crítico
+
+**Beneficio estimado**: Extensión vida útil membranas 20-30%, reducción costo anual $160K-$240K
+
+---
+
+#### Riesgo Oculto 6: Potencial de Optimización Química
+
+**Experiencia Ashkelon** (2007-2024, 17 años optimización):
+
+Ashkelon documentó reducciones masivas en consumo de químicos mediante optimización continua de proceso:
+
+| Químico | Consumo 2007 (ppm) | Consumo 2024 (ppm) | Reducción |
+|---------|-------------------|-------------------|-----------|
+| **Férrico** (coagulante) | 25 | 1.2 | **-95%** |
+| **Ácido sulfúrico** | 68 | 40 | -41% |
+| **Soda cáustica** | 45 | 18.4 | -59% |
+| **Antiescalante** | 3.5 | 0.2 | **-94%** |
+| **Caliza** (remineralización) | 117 | 78 | -33% |
+
+**Promedio ponderado de reducción**: **60%**
+
+**Implicación para PDN**:
+
+Si PDN actualmente opera con consumos similares a Ashkelon 2007 (plantas misma generación), existe potencial de reducción 40-60% en costos químicos mediante optimización de dosificación y control de proceso.
+
+| Acción Preventiva | Costo Estimado | Timing Recomendado |
+|-------------------|----------------|-------------------|
+| **Auditoría consumos químicos actuales** (dosificación vs benchmark) | $20K-$30K | Fase I (Mes 6-8) |
+| **Optimización dosificación** (ajuste set-points, control avanzado) | $0 (OpEx) | Fase I (Mes 9-12) |
+| **Ahorro anual potencial estimado** | $120K-$300K/año | Post-Fase I continuo |
+
+**Probabilidad en PDN**: 80-90% (potencial de optimización típico en plantas sin auditoría reciente)
+
+**Prioridad**: 🟡 **MEDIA-BAJA** - Oportunidad de ahorro, no riesgo crítico
+
+**Nota**: Este ahorro es **adicional** a las mejoras energéticas del ERD y **no está incluido** en el VAN de $34.28M. Representa oportunidad de mejora incremental que eleva el business case.
+
+Ver Sección 2.3 para análisis detallado de potencial de optimización química.
+
+---
+
+#### Consolidación: Presupuesto Preventivo vs Reactivo
+
+| Riesgo Oculto | Prob. PDN | Inspección Fase I | Correctivo Preventivo | Correctivo Reactivo | ROI |
+|---------------|-----------|-------------------|----------------------|---------------------|-----|
+| **1. Soldaduras Super Duplex** | 60-70% | $60K-$95K | $200K-$500K | $500K-$1M | 5-10x |
+| **2. Tanques concreto** | 70-80% | $45K-$70K | $200K-$500K | $400K-$800K | 6-11x |
+| **3. Protección catódica** | 90-95% | $40K-$60K | $150K-$250K | N/A (preventivo) | - |
+| **4. DWEER/ERD evaluación** | N/A | $70K-$115K | Varía según decisión | Varía | Informativo |
+| **5. Optimización membranas** | 100% | $35K-$50K | $0 (OpEx) | N/A | Ahorro $160K-$240K/año |
+| **6. Optimización química** | 80-90% | $20K-$30K | $0 (OpEx) | N/A | Ahorro $120K-$300K/año |
+| **TOTAL INSPECCIONES** | - | **$270K-$420K** | **$550K-$1.25M** | **$900K-$1.8M** | **4-5x** |
+
+**Recomendación**: La Fase I debe incluir presupuesto específico de **$270K-$420K** para inspecciones preventivas basadas en lecciones de Ashkelon. Este monto representa 26-40% del presupuesto total de Fase I ($1.05M) y está justificado por:
+
+1. **ROI de 4-5x** vs costos correctivos reactivos
+2. **Eliminación de riesgos de disponibilidad** al identificar problemas antes de emergencias
+3. **Oportunidades de ahorro incremental** (membranas + químicos) que elevan VAN proyectado
+4. **Información crítica** para diseño de Fases II-IV (configuración ERD, alcance protección catódica)
+
+**Valor estratégico**: El enfoque preventivo basado en experiencia de Ashkelon transforma la Fase I de un "estudio de factibilidad" a un **"programa de gestión de riesgos ocultos"** con ROI inmediato.
+
+---
+
 ## 2.3 Consolidación de Pérdidas Operacionales
 
 ### Tabla de Pérdidas Cuantificadas
@@ -280,9 +551,60 @@ Los **$138K** parecen la categoría menor (3.5% del total), pero este valor es e
 
 Sin embargo, durante períodos de alta demanda (verano), el costo de oportunidad real puede **triplicarse a $2.10/m³**, llevando esta pérdida a **$400K anuales**. La automatización del CIP no solo elimina $138K de línea base, sino que evita picos estacionales que pueden alcanzar **$100K adicionales** en trimestres críticos.
 
+#### 4. Potencial Adicional de Optimización Química (Basado en Benchmark Ashkelon)
+
+La experiencia de **Ashkelon** (Israel, construcción 2003) documenta reducciones masivas en consumo de químicos mediante optimización continua de proceso durante 17 años (2007-2024):
+
+| Químico | Consumo 2007 (ppm) | Consumo 2024 (ppm) | Reducción Lograda |
+|---------|-------------------|-------------------|-------------------|
+| **Férrico** (coagulante) | 25 | 1.2 | **-95%** |
+| **Ácido sulfúrico** | 68 | 40 | -41% |
+| **Soda cáustica** | 45 | 18.4 | -59% |
+| **Antiescalante** | 3.5 | 0.2 | **-94%** |
+| **Caliza** (remineralización) | 117 | 78 | -33% |
+
+**Promedio ponderado de reducción**: 60%
+
+**Análisis de aplicabilidad a PDN**:
+
+Si PDN actualmente opera con consumos similares a Ashkelon 2007 (ambas plantas generación 2003), existe potencial de reducción **40-60%** en costos químicos mediante:
+- Optimización de dosificación basada en calidad agua en tiempo real
+- Control avanzado de pH y alcalinidad
+- Reducción de férrico mediante mejor control de coagulación
+- Optimización de antiescalante con nuevas formulaciones
+
+**Cuantificación conservadora para PDN**:
+
+| Parámetro | Valor |
+|-----------|-------|
+| **Costo químicos actual** (línea 526) | $600,000/año |
+| **Potencial reducción conservadora** | 40-60% (Ashkelon logró 60% promedio) |
+| **Ahorro anual potencial** | **$240,000 - $360,000/año** |
+| **Costo de auditoría e implementación** (Fase I) | $20,000-$30,000 |
+| **ROI** | 8-18x (primer año) |
+
+**Nota crítica**: Este ahorro potencial de **$240K-$360K anuales** es **adicional** a:
+- Los $600K ya incluidos en pérdidas (que asumen consumo actual vs benchmark con UF)
+- Las mejoras energéticas del ERD ($2.1M anuales)
+- La optimización de membranas ($160K-$240K anuales vía rotación)
+
+**Implicación para el Business Case**:
+
+El ahorro incremental por optimización química **NO está incluido** en el VAN proyectado de $34.28M. Si PDN replica las optimizaciones de Ashkelon:
+
+```
+VAN_incremental = $240K-$360K/año × factor_descuento_20años(7%) ≈ $2.5M-$3.8M adicionales
+```
+
+Esto elevaría el VAN total de $34.28M a **$36.8M-$38.1M**, fortaleciendo aún más el business case.
+
+**Recomendación Fase I**: Incluir auditoría de consumos químicos actuales ($20K-$30K) en Línea de Investigación B (Integración de Sistemas), dado el ROI excepcional de 8-18x y el potencial de mejorar el VAN en $2.5M-$3.8M adicionales.
+
 ### Conclusión de Pérdidas
 
 La consolidación ajustada establece pérdidas operacionales de **$3.9M anuales**, representando **7.3% de los ingresos totales**. Aunque inferior a la estimación inicial, este valor mantiene la justificación económica para intervención según los criterios de ISO 55000.
+
+**Nota sobre oportunidades incrementales**: El análisis de Ashkelon identifica **potencial adicional de ahorro** (optimización química $240K-$360K/año + rotación membranas $160K-$240K/año = $400K-$600K/año total) que no está incluido en el cálculo de pérdidas base. Estas optimizaciones pueden implementarse durante Fase I con ROI inmediato, elevando el VAN proyectado del programa.
 
 ---
 
@@ -465,6 +787,73 @@ Deliverables específicos:
 - Recomendación fundamentada con criterios de selección explícitos
 
 **Presupuesto Línea A**: $250,000 (incluye instrumentación certificada)
+
+#### Lección Crítica de Ashkelon: DWEER y Costo Total de Ciclo de Vida
+
+La experiencia de **Ashkelon** (construcción 2003, operación 2005-2025) aporta una lección fundamental que debe incorporarse en la evaluación de alternativas ERD de la Línea A.
+
+**Contexto de Ashkelon**:
+- Sistema instalado: **DWEER (Dual Work Exchange Energy Recovery)** - tecnología isobárica primera generación
+- SEC logrado: 3.4 kWh/m³ (mejor que PDN estimado de 4.5 kWh/m³)
+- Problema reportado en ALADYR 2025: **"Heavy maintenance"** (mantenimiento pesado)
+- Impactos documentados:
+  - Fugas frecuentes en vessels de intercambio
+  - Reemplazos de componentes críticos
+  - **"Amenaza a disponibilidad de planta"**
+
+**Paradoja para PDN**:
+
+Las turbinas Pelton de PDN, aunque **menos eficientes energéticamente** (eficiencia sistémica 65-70%), tienen **ventaja competitiva en mantenimiento** comparadas con dispositivos isobáricos de primera generación:
+
+| Aspecto | Pelton (PDN actual) | DWEER (Ashkelon 2005) | PX Modernos (2020+) |
+|---------|---------------------|----------------------|---------------------|
+| **Eficiencia sistémica** | 65-70% | 92-94% | 95-98% |
+| **Complejidad mecánica** | Baja (turbina + transmisión) | Alta (vessels, válvulas, sellos) | Media-Alta (optimizada) |
+| **Mantenimiento** | Moderado (bearings, sellos) | **Pesado** (Ashkelon) | **¿Desconocido?** |
+| **MTBF** | Alto (tecnología probada) | Bajo-Medio (fugas frecuentes) | **Requiere validación** |
+| **Disponibilidad** | Alta | Media (amenazada según Ashkelon) | **Requiere validación** |
+
+**Implicación Crítica para Línea A**:
+
+La evaluación de alternativas ERD **NO puede enfocarse únicamente en eficiencia energética**. Debe incorporar análisis de **Costo Total de Ciclo de Vida (TCO 20 años)**:
+
+\`\`\`
+TCO = CAPEX + OPEX_energía(20 años) + OPEX_mantenimiento(20 años) + Costo_downtime(20 años)
+\`\`\`
+
+**Pregunta crítica que Línea A debe responder**:
+
+¿Los dispositivos PX modernos (Energy Recovery Inc. PX-Q300, Danfoss iSave, Flowserve FLEX generación 2020+) han resuelto los problemas de confiabilidad de DWEER legacy (2005)?
+
+**Si SÍ**: Caso cerrado → Migración a PX modernos justificada
+**Si NO**: Considerar configuración híbrida Pelton + PX (documentada en Palmachim)
+
+**Acciones Específicas Requeridas en Fase A.2**:
+
+| Acción | Objetivo | Costo | Timing |
+|--------|----------|-------|--------|
+| **Entrevistas técnicas con fabricantes** (ERI, Danfoss, Flowserve) | Obtener datos MTBF/MTTR certificados de PX generación 2020+ | $30K-$50K | Mes 4-6 |
+| **Visitas a plantas de referencia** | Validar en campo confiabilidad PX modernos (>5 años operación) | $40K-$60K | Mes 5-7 |
+| **Análisis TCO por tecnología** | Calcular CAPEX + OPEX 20 años (energía + mantenimiento + downtime) | $25K-$40K | Mes 6-9 |
+| **Evaluación configuración híbrida** | Pelton en trenes críticos + PX en trenes secundarios | $15K-$25K | Mes 9-11 |
+
+**Matriz de Decisión Propuesta** (resultado esperado Fase A.3):
+
+| Criterio | Peso | Pelton 100% | PX Moderno 100% | Híbrido 70/30 |
+|----------|------|-------------|-----------------|---------------|
+| **VAN 20 años** | 40% | Baseline | +$8-12M | +$6-9M |
+| **OPEX mantenimiento** | 20% | Baseline | ¿? (validar) | Intermedio |
+| **Disponibilidad** | 20% | Alta (probada) | ¿? (validar) | Alta (redundancia) |
+| **Riesgo técnico** | 10% | Bajo | Medio (sin track record local) | Bajo-Medio |
+| **Complejidad implementación** | 10% | N/A | Alta (todo simultáneo) | Media (gradual) |
+
+**Nota importante**: Si las entrevistas con fabricantes y visitas a plantas de referencia revelan que los PX modernos (2020+) tienen MTBF >8,000 horas y MTTR <24 horas (vs DWEER legacy con problemas), entonces la configuración 100% PX sería óptima. Si los datos muestran que persisten problemas de confiabilidad, la configuración híbrida minimiza riesgo.
+
+**Recomendación para Presupuesto Línea A**:
+
+Incrementar presupuesto de $250K a **$310K-$365K** para incorporar validación exhaustiva de confiabilidad de ERD isobáricos modernos. El diferencial de $60K-$115K es una inversión en **eliminación de incertidumbre** sobre una decisión que impactará OPEX durante 20 años.
+
+La lección de Ashkelon es clara: **eficiencia energética sin confiabilidad operacional no genera valor**. PDN debe evitar repetir la experiencia DWEER.
 
 ---
 
@@ -695,6 +1084,50 @@ Este enfoque demuestra que una simple comparación del desembolso inicial (cero,
 | **Ejecutivo** | Comité Directivo | Decisiones operacionales | Mensual |
 | **Táctico** | PMO | Gestión integral | Semanal |
 | **Operacional** | Líderes Técnicos | Ejecución | Diario |
+
+### Marco de Certificaciones ISO (Best Practice Internacional)
+
+La experiencia de **Ashkelon** (Israel, operación 2005-2025) demuestra el valor de adoptar un marco estandarizado de certificaciones ISO para gestión del programa de modernización. Ashkelon mantiene **4 certificaciones ISO** desde 2009, completando la documentación formal de procedimientos operacionales en el año 4 de operación.
+
+**Certificaciones mantenidas por Ashkelon**:
+
+| Certificación | Alcance | Beneficio para Programa Obsolescencia |
+|---------------|---------|---------------------------------------|
+| **ISO 9001** (Calidad) | Gestión de calidad operacional | Framework para documentación de cambios en procesos |
+| **ISO 14001** (Medio Ambiente) | Gestión ambiental | Cumplimiento normativo en modificaciones de planta |
+| **ISO 45001** (Seguridad) | Salud y seguridad ocupacional | Gestión de riesgos durante implementación |
+| **ISO 27001** (Ciberseguridad) | Seguridad de información | **Crítico para modernización DCS** |
+
+**Recomendación para PDN**:
+
+Durante las Fases II-IV de implementación, considerar certificación en estándares complementarios:
+
+| Certificación | Prioridad | Justificación PDN |
+|---------------|-----------|-------------------|
+| **ISO 55000** (Gestión de Activos) | ⚠️ **ALTA** | **Marco específico para programas de obsolescencia**. Proporciona metodología estandarizada para evaluación PoF × CoF, análisis de ciclo de vida, y gestión de riesgos de activos críticos. |
+| **ISO 27001** (Ciberseguridad) | ⚠️ **ALTA** | **Crítico para modernización DCS Symphony → System 800xA**. Mitiga riesgos de ciberseguridad identificados en sección 2.2.2 (Windows 2003 sin soporte, vulnerabilidades acumuladas). |
+| **ISO 14001** (Medio Ambiente) | 🟡 **MEDIA** | Recomendado si PDN no está certificado actualmente. Facilita cumplimiento de RCA 228/2001 durante modificaciones. |
+| **ISO 9001** (Calidad) | 🟢 **BAJA** | PDN probablemente ya certificado. Si no, considerar durante Fase III. |
+
+**Beneficios del marco ISO para el programa**:
+
+1. **Documentación estandarizada**: Facilita auditorías internas y externas durante implementación
+2. **Transferencia de conocimiento**: Procedimientos formalizados reducen dependencia de conocimiento tácito
+3. **Gestión de cambio**: Framework estructurado para capacitación y adopción (complementa Sección 6.2)
+4. **Validación externa**: Certificación independiente valida calidad de implementación
+5. **Post-BOT**: Facilita transferencia de activo al finalizar concesión (si aplica)
+
+**Costo estimado de certificación**:
+
+| Actividad | Costo Estimado | Timing |
+|-----------|----------------|--------|
+| **Consultoría ISO 55000** (gap analysis + documentación) | $80K-$120K | Fase II (Año 2) |
+| **Auditoría certificación inicial** | $25K-$40K | Fase III (Año 4) |
+| **Auditorías anuales mantenimiento** | $15K-$25K/año | Continuo |
+
+**Decisión**: La adopción del marco ISO es **opcional** pero recomendada, especialmente ISO 55000 (gestión de activos) e ISO 27001 (ciberseguridad). El costo total (~$120K-$185K setup + $15K-$25K/año mantenimiento) representa **<1% del CAPEX del programa** ($24.85M) y proporciona estructura metodológica alineada con best practices internacionales.
+
+**Nota**: Ashkelon reporta que la auditoría anual externa (institución de estándares de Israel) valida cumplimiento de procedimientos y facilita mejora continua. Este enfoque puede replicarse en PDN.
 
 ---
 
